@@ -1,4 +1,4 @@
-public class Arithmetic{
+public class Arithmetics{
 public static void main(String args[]){
 int a,b;
 system.out.println("enter values: ",a,b);
